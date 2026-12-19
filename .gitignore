@@ -1,0 +1,36 @@
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+.env.local
+.env.*.local
+
+# SQLite Database, Backups, Screenshots & WAL/SHM files
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite*
+data/backups/
+data/screenshots/
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Logs & OS files
+data/logs/
+*.log
+*.log.*
+.DS_Store
+Thumbs.db

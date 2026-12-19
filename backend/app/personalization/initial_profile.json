@@ -1,0 +1,92 @@
+{
+  "seed_version": 1,
+  "note": "Initial seeded hypotheses about communication, learning, and reasoning preferences. Not scientifically confirmed cognitive biases.",
+  "profile_defaults": {
+    "summary": "Prefers structured, practical, evidence-verified explanations starting from why something works internally, with high sensitivity to simplicity, continuity, and constructive challenge.",
+    "preferred_depth": "balanced",
+    "technical_level": "advanced",
+    "challenge_openness": "high"
+  },
+  "observations": [
+    {
+      "slug": "why_first_reasoning",
+      "category": "reasoning_pattern",
+      "label": "Why-first reasoning preference",
+      "description": "Prefers understanding why something happens and how it works internally before jumping to conclusions or implementation.",
+      "domains": ["general", "technology", "science"],
+      "confidence": 0.55,
+      "status": "seeded_hypothesis",
+      "evidence_rationale": "Initial hypothesis seeded from prior project interactions."
+    },
+    {
+      "slug": "practical_orientation",
+      "category": "learning_preference",
+      "label": "Practical orientation",
+      "description": "Prefers practical implementation, actionable explanations, and concrete real-world examples over abstract theory alone.",
+      "domains": ["general", "technology", "finance", "business"],
+      "confidence": 0.55,
+      "status": "seeded_hypothesis",
+      "evidence_rationale": "Initial hypothesis seeded from prior project interactions."
+    },
+    {
+      "slug": "structure_first_learning",
+      "category": "learning_preference",
+      "label": "Structure-first learning",
+      "description": "Prefers understanding the architecture, foundation, and component boundaries before implementing changes.",
+      "domains": ["general", "technology", "education"],
+      "confidence": 0.55,
+      "status": "seeded_hypothesis",
+      "evidence_rationale": "Initial hypothesis seeded from prior project interactions."
+    },
+    {
+      "slug": "simplicity_preference",
+      "category": "communication_preference",
+      "label": "Simplicity preference",
+      "description": "Dislikes unnecessary complexity, overengineering, bloated abstractions, and unnecessary rewrites.",
+      "domains": ["general", "technology"],
+      "confidence": 0.55,
+      "status": "seeded_hypothesis",
+      "evidence_rationale": "Initial hypothesis seeded from prior project interactions."
+    },
+    {
+      "slug": "evidence_and_verification_preference",
+      "category": "reasoning_pattern",
+      "label": "Evidence and verification preference",
+      "description": "Values concrete testing, source verification, validation checks, and factual accuracy over guesses.",
+      "domains": ["general", "technology", "news_current_affairs", "finance"],
+      "confidence": 0.55,
+      "status": "seeded_hypothesis",
+      "evidence_rationale": "Initial hypothesis seeded from prior project interactions."
+    },
+    {
+      "slug": "context_continuity_preference",
+      "category": "communication_preference",
+      "label": "Context continuity preference",
+      "description": "Expects previous conversations, established project decisions, and ongoing architecture context to be remembered and honored.",
+      "domains": ["general", "technology"],
+      "confidence": 0.55,
+      "status": "seeded_hypothesis",
+      "evidence_rationale": "Initial hypothesis seeded from prior project interactions."
+    },
+    {
+      "slug": "constructive_challenge_preference",
+      "category": "reasoning_pattern",
+      "label": "Constructive challenge preference",
+      "description": "Appreciates being respectfully challenged with evidence when assumptions are flawed rather than receiving blind agreement.",
+      "domains": ["general", "technology", "business", "finance"],
+      "confidence": 0.55,
+      "status": "seeded_hypothesis",
+      "evidence_rationale": "Initial hypothesis seeded from prior project interactions."
+    },
+    {
+      "slug": "precision_and_consistency_preference",
+      "category": "behavioural_pattern",
+      "label": "Precision and consistency preference",
+      "description": "Notices contradictions, missing steps, and deviations from previously established requirements or agreements.",
+      "domains": ["general", "technology"],
+      "confidence": 0.55,
+      "status": "seeded_hypothesis",
+      "evidence_rationale": "Initial hypothesis seeded from prior project interactions."
+    }
+  ]
+}
